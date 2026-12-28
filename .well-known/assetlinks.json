@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.mhallek.banknotenalbum",
+      "sha256_cert_fingerprints": [
+        "9D:40:22:C3:02:F2:89:30:6C:C7:83:30:CA:7B:C7:53:4C:79:DD:9C:A9:D2:4F:8F:4E:1C:17:98:4C:52:5F:DE"
+      ]
+    }
+  }
+]
